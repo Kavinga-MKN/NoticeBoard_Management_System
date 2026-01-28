@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f6f8fb;
+    color: #1f2b4d;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #fff;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+}
+
+.logo {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.logo-icon {
+    background: #1f2b4d;
+    color: #fff;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+nav a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: #1f2b4d;
+    
+}
+
+nav a.active {
+    background: #fca311;
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logout {
+    border: 1px solid #ddd;
+    padding: 6px 14px;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* MAIN */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.03);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subtext {
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+/* TABLE */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.data-table th {
+    background: #f6f8fb;
+    text-align: left;
+}
+
+/* FORM */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #dbe1f0;
+}
+
+/* BUTTONS */
+.btn-primary {
+    padding: 12px 22px;
+    background: #fca311;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-outline {
+    padding: 8px 16px;
+    border: 1px solid #dbe1f0;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.btn-outline:hover {
+    background: #f6f8fb;
+}
+
+.danger {
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .card-header {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+}
